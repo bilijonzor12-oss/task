@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task.com — Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images (2).png">
+  
+</head>
+
+<body>
+
+
+  <aside class="sidebar">
+
+    <div class="logo">
+      <i class="fa-solid fa-circle-check"></i>
+      Task.com
+    </div>
+
+
+    <div class="menu">
+
+      <button class="menu-item active" id="menu-all">
+        <i class="fa-solid fa-table-columns"></i>
+        My Board
+        <span class="badge">7</span>
+      </button>
+
+      <p class="menu-label">Tasks</p>
+
+      <button class="menu-item">
+        <i class="fa-solid fa-list-check"></i>
+        Should make
+        <span class="badge">3</span>
+      </button>
+
+      <button class="menu-item">
+        <i class="fa-solid fa-hourglass-half"></i>
+        Making
+        <span class="badge">2</span>
+      </button>
+
+      <button class="menu-item">
+        <i class="fa-solid fa-circle-check"></i>
+        Done
+        <span class="badge">2</span>
+      </button>
+
+      <button class="menu-item" id="menu-pinned">
+        <i class="fa-solid fa-thumbtack"></i>
+        Pinned
+        <span class="badge" id="count-pinned">0</span>
+      </button>
+
+    </div>
+
+
+  </aside>
+
+
+
+  <main class="main">
+
+    <header class="topbar">
+      <h1>My Project Board</h1>
+      <p class="subtitle">Organize your tasks and pin the important ones!</p>
+    </header>
+
+
+    <section class="board">
+
+
+      <div class="column todo-column">
+
+        <div class="column-head">
+          <span class="dot"></span>
+          <h2>To Do</h2>
+          <span class="count">3</span>
+        </div>
+
+        <div class="cards">
+
+          <div class="card Bug pinned">
+            <div class="card-top">
+              <h3>Fix login bug</h3>
+              <i class="fa-solid fa-bug card-icon"></i>
+            </div>
+            <p>Users can't login sometimes.</p>
+            <div class="card-info">
+              <span class="date"><i class="fa-regular fa-calendar"></i>Dec 21, 2026</span>
+              <span class="tag Bug">Bug</span>
+            </div>
+            <div class="card-buttons">
+              <button class="progress-btn"><i class="fa-solid fa-hourglass-half"></i> Progress</button>
+              <button class="done-btn"><i class="fa-solid fa-check"></i> Done</button>
+              <button class="pin-btn active"><i class="fa-solid fa-thumbtack"></i> Pin</button>
+            </div>
+          </div>
+
+          <div class="card UI">
+            <div class="card-top">
+              <h3>Design website homepage</h3>
+              <i class="fa-solid fa-palette card-icon"></i>
+            </div>
+            <p>Create modern design for landing page.</p>
+            <div class="card-info">
+              <span class="date"><i class="fa-regular fa-calendar"></i>Dec 20, 2026</span>
+              <span class="tag UI">UI</span>
+            </div>
+            <div class="card-buttons">
+              <button class="progress-btn"><i class="fa-solid fa-hourglass-half"></i> Progress</button>
+              <button class="done-btn"><i class="fa-solid fa-check"></i> Done</button>
+              <button class="pin-btn"><i class="fa-solid fa-thumbtack"></i> Pin</button>
+            </div>
+          </div>
+
+          <div class="card Docs">
+            <div class="card-top">
+              <h3>Write documentation</h3>
+              <i class="fa-solid fa-file-lines card-icon"></i>
+            </div>
+            <p>Add clear docs for users.</p>
+            <div class="card-info">
+              <span class="date"><i class="fa-regular fa-calendar"></i>Dec 22, 2026</span>
+              <span class="tag Docs">Docs</span>
+            </div>
+            <div class="card-buttons">
+              <button class="progress-btn"><i class="fa-solid fa-hourglass-half"></i> Progress</button>
+              <button class="done-btn"><i class="fa-solid fa-check"></i> Done</button>
+              <button class="pin-btn"><i class="fa-solid fa-thumbtack"></i> Pin</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="column progress-column">
+
+        <div class="column-head">
+          <span class="dot"></span>
+          <h2>In Progress</h2>
+          <span class="count">2</span>
+        </div>
+
+        <div class="cards">
+
+          <div class="card Feature">
+            <div class="card-top">
+              <h3>Add dark mode</h3>
+              <i class="fa-solid fa-moon card-icon"></i>
+            </div>
+            <p>Implement dark theme across the app.</p>
+            <div class="card-info">
+              <span class="date"><i class="fa-regular fa-calendar"></i>Dec 19, 2026</span>
+              <span class="tag Feature">Feature</span>
+            </div>
+            <div class="card-buttons">
+              <button class="progress-btn active"><i class="fa-solid fa-hourglass-half"></i> Progress</button>
+              <button class="done-btn"><i class="fa-solid fa-check"></i> Done</button>
+              <button class="pin-btn"><i class="fa-solid fa-thumbtack"></i> Pin</button>
+            </div>
+          </div>
+
+          <div class="card Testing">
+            <div class="card-top">
+              <h3>Optimize performance</h3>
+              <i class="fa-solid fa-gauge-high card-icon"></i>
+            </div>
+            <p>Improve loading speed.</p>
+            <div class="card-info">
+              <span class="date"><i class="fa-regular fa-calendar"></i>Dec 20, 2026</span>
+              <span class="tag Testing">Testing</span>
+            </div>
+            <div class="card-buttons">
+              <button class="progress-btn active"><i class="fa-solid fa-hourglass-half"></i> Progress</button>
+              <button class="done-btn"><i class="fa-solid fa-check"></i> Done</button>
+              <button class="pin-btn"><i class="fa-solid fa-thumbtack"></i> Pin</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="column done-column">
+
+        <div class="column-head">
+          <span class="dot"></span>
+          <h2>Done</h2>
+          <span class="count">2</span>
+        </div>
+
+        <div class="cards">
+
+          <div class="card Dev">
+            <div class="card-top">
+              <h3>Setup project repo</h3>
+              <i class="fa-solid fa-code card-icon"></i>
+            </div>
+            <p>Create GitHub repository and setup CI.</p>
+            <div class="card-info">
+              <span class="date"><i class="fa-regular fa-calendar"></i>Dec 18, 2026</span>
+              <span class="tag Dev">Dev</span>
+            </div>
+            <div class="card-buttons">
+              <button class="progress-btn"><i class="fa-solid fa-hourglass-half"></i> Progress</button>
+              <button class="done-btn active"><i class="fa-solid fa-check"></i> Done</button>
+              <button class="pin-btn"><i class="fa-solid fa-thumbtack"></i> Pin</button>
+            </div>
+          </div>
+
+          <div class="card Planning">
+            <div class="card-top">
+              <h3>Plan project roadmap</h3>
+              <i class="fa-solid fa-map card-icon"></i>
+            </div>
+            <p>Define milestones and release plan.</p>
+            <div class="card-info">
+              <span class="date"><i class="fa-regular fa-calendar"></i>Dec 17, 2026</span>
+              <span class="tag Planning">Planning</span>
+            </div>
+            <div class="card-buttons">
+              <button class="progress-btn"><i class="fa-solid fa-hourglass-half"></i> Progress</button>
+              <button class="done-btn active"><i class="fa-solid fa-check"></i> Done</button>
+              <button class="pin-btn"><i class="fa-solid fa-thumbtack"></i> Pin</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+
+    </section>
+
+  </main>
+
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
